@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Static Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 3rem 0;
+        }
+        
+        .card {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .card h2 {
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 3rem;
+        }
+        
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .tech-item {
+            background: white;
+            padding: 1rem;
+            border-radius: 4px;
+            text-align: center;
+            border: 2px solid #667eea;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🚀 Welcome to My Static Website</h1>
+            <p class="subtitle">Hosted on AWS S3 with CloudFront CDN</p>
+        </div>
+    </header>
+    
+    <main class="container content">
+        <div class="card">
+            <h2>About This Project</h2>
+            <p>This is a serverless static website deployed on AWS using modern cloud technologies. The website demonstrates the power of serverless architecture with global content delivery.</p>
+        </div>
+        
+        <div class="card">
+            <h2>AWS Technologies Used</h2>
+            <div class="tech-stack">
+                <div class="tech-item">
+                    <strong>Amazon S3</strong>
+                    <p>Static hosting</p>
+                </div>
+                <div class="tech-item">
+                    <strong>CloudFront</strong>
+                    <p>Global CDN</p>
+                </div>
+                <div class="tech-item">
+                    <strong>Route 53</strong>
+                    <p>DNS management</p>
+                </div>
+                <div class="tech-item">
+                    <strong>ACM</strong>
+                    <p>SSL/TLS certificates</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2>Benefits of This Architecture</h2>
+            <ul style="list-style-position: inside;">
+                <li>✅ Global low-latency content delivery</li>
+                <li>✅ Automatic SSL/TLS encryption</li>
+                <li>✅ Infinite scalability</li>
+                <li>✅ Cost-effective (pay per use)</li>
+                <li>✅ No server maintenance required</li>
+                <li>✅ High availability by default</li>
+            </ul>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2024 AWS DevOps Projects | Built with ❤️ on AWS</p>
+    </footer>
+</body>
+</html>

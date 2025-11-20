@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECS Fargate Application</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🐳 Containerized Application</h1>
+            <p>Running on Amazon ECS with AWS Fargate</p>
+        </div>
+    </header>
+    
+    <main class="container">
+        <section class="hero">
+            <h2>Welcome to Project 4</h2>
+            <p>This application demonstrates containerization using Docker and orchestration with Amazon ECS.</p>
+        </section>
+        
+        <section class="features">
+            <div class="feature-card">
+                <h3>🚀 Serverless Containers</h3>
+                <p>No EC2 instances to manage with AWS Fargate</p>
+            </div>
+            
+            <div class="feature-card">
+                <h3>📦 Docker Containers</h3>
+                <p>Packaged application with all dependencies</p>
+            </div>
+            
+            <div class="feature-card">
+                <h3>🔄 Auto Scaling</h3>
+                <p>Scales based on CPU and memory utilization</p>
+            </div>
+            
+            <div class="feature-card">
+                <h3>🔒 Secure</h3>
+                <p>Private subnets with security groups</p>
+            </div>
+        </section>
+        
+        <section class="info">
+            <h2>Container Information</h2>
+            <div class="info-box">
+                <p><strong>Image:</strong> nginx:1.21-alpine</p>
+                <p><strong>Orchestrator:</strong> Amazon ECS</p>
+                <p><strong>Compute:</strong> AWS Fargate</p>
+                <p><strong>Registry:</strong> Amazon ECR</p>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2024 AWS DevOps Projects | Container Edition</p>
+    </footer>
+    
+    <script>
+        // Display container info dynamically
+        document.addEventListener('DOMContentLoaded', function() {
+            const infoBox = document.querySelector('.info-box');
+            
+            // Add timestamp
+            const timestamp = document.createElement('p');
+            timestamp.innerHTML = '<strong>Loaded:</strong> ' + new Date().toLocaleString();
+            infoBox.appendChild(timestamp);
+        });
+    </script>
+</body>
+</html>
